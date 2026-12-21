@@ -2,7 +2,7 @@ let lastTrailTime = 0;
 
 document.addEventListener("mousemove", (e) => {
     const now = performance.now();
-    if (now - lastTrailTime < 25) return;
+    if (now - lastTrailTime < 12) return;
     lastTrailTime = now;
 
     const dot = document.createElement("span");
@@ -15,7 +15,7 @@ document.addEventListener("mousemove", (e) => {
         dot.style.transform = "translate(-50%, -50%) scale(0.1)";
         dot.style.opacity = "0";
     });
-    
+
     setTimeout(() => {
         dot.remove();
     }, 450);
