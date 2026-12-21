@@ -1,5 +1,5 @@
 # Chrismastify my Tree
-This is a website made specially for Christmas 2026, where it features a Christmas tree and ornaments that have been added by others! I made this using Visual Studio Code and Firebase as the website's database.
+This is a website made specially for Christmas 2026 for Hack Club Advent, where it features a Christmas tree and ornaments that have been added by others! I made this using Visual Studio Code and Firebase as the website's database.
 
 Demo link: [Link](https://rantles.github.io/chrismastify-my-tree/)
 ## Features
