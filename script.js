@@ -1,14 +1,14 @@
 const firebaseConfig = {
-  apiKey: "AIzaSyBguYVEQbI727KYFnV-EeOwbxsVANIk2sE",
-  authDomain: "tree-fb523.firebaseapp.com",
-  databaseURL: "https://tree-fb523-default-rtdb.asia-southeast1.firebasedatabase.app",
-  projectId: "tree-fb523",
-  storageBucket: "tree-fb523.firebasestorage.app",
-  messagingSenderId: "1034365970585",
-  appId: "1:1034365970585:web:e28a42f8a364d25a8b7008",
-  measurementId: "G-584P3BZRR3"
-};
-firebase.initializeApp(firebaseConfig);
+    apiKey: "AIzaSyBguYVEQbI727KYFnV-EeOwbxsVANIk2sE",
+    authDomain: "tree-fb523.firebaseapp.com",
+    databaseURL: "https://tree-fb523-default-rtdb.asia-southeast1.firebasedatabase.app",
+    projectId: "tree-fb523",
+    storageBucket: "tree-fb523.firebasestorage.app",
+    messagingSenderId: "1034365970585",
+    appId: "1:1034365970585:web:e28a42f8a364d25a8b7008",
+    measurementId: "G-584P3BZRR3"
+                    };
+}
 const notebook = firebase.database().ref("gifts");
 
 const tree = document.getElementById("tree");
