@@ -1,7 +1,7 @@
 const firebaseConfig = {
     apiKey: "AIzaSyBguYVEQbI727KYFnV-EeOwbxsVANIk2sE",
     authDomain: "tree-fb523.firebaseapp.com",
-    databaseURL: "https://tree-fb523-default-rtdb.asia-southeast1.firebasedatabase.app",
+    databaseURL: "https://tree-fb523-default-rtdb.asia-southeast1.firebasedatabase.app/",
     projectId: "tree-fb523",
     storageBucket: "tree-fb523.firebasestorage.app",
     messagingSenderId: "1034365970585",
@@ -11,7 +11,7 @@ const firebaseConfig = {
 }
 
 firebase.initializeApp(firebaseConfig)
-const notebook = firebase.database().ref("gifts");
+const notebook = firebasee().ref("gifts");
 
 const tree = document.getElementById("tree");
 const count = document.getElementById("count");
@@ -54,7 +54,7 @@ function showGift(gift) {
     tree.appendChild(image);
  
     giftCount = giftCount + 1;
-    count.textContent = giftCount + "jolly";
+    count.textContent = giftCount + " jolly";
 };
 
 notebook.on("child_added", function (snapshot) {
