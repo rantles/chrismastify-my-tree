@@ -108,3 +108,11 @@ button {
     transition: transform 0.45s ease-out, opacity 0.45s ease-out;
     z-index: 9999;
 }
+
+#picker label {
+        display: flex;
+            flex-direction: column-reverse;
+                align-items: center;
+                    gap: 6px;
+                    }
+}
