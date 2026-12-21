@@ -7,7 +7,7 @@ const firebaseConfig = {
     messagingSenderId: "1034365970585",
     appId: "1:1034365970585:web:e28a42f8a364d25a8b7008",
     measurementId: "G-584P3BZRR3"
-                    };
+                    
 }
 const notebook = firebase.database().ref("gifts");
 
