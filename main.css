@@ -22,8 +22,10 @@ p {
 }
 
 /* message box */
-#writeBox {
+#writeBox img {
     width: calc(100%-32pm);
+    height: 110px;
+    object-fit: contain;
 }
 
 
