@@ -111,8 +111,8 @@ button {
 
 #picker label {
         display: flex;
-            flex-direction: column-reverse;
-                align-items: center;
-                    gap: 6px;
+        flex-direction: column-reverse;
+        align-items: center;
+        gap: 6px;
                     }
 }
