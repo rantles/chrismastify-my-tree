@@ -3,9 +3,9 @@ body {
     color: #F1F5F9;
     text-align: center;
     font-family: cursive;
-    padding: 16px;
+    padding: 15px;
     font-size: 17px;
-    line-height: 1.5;
+    line-height: 1;
 
 }
 * {
@@ -14,13 +14,13 @@ body {
 
 #tree {
     position: relative;
-    width: fit-content
+    width: fit-content;
     margin: 16px auto;
 }
 
 #treeImage {
     display: block;
-    width: 300px;
+    width: px;
     max-width: 80vw;
     height: auto;
 }
@@ -35,7 +35,15 @@ body {
 
 }
 
-
+button {
+    font-family: inherit;
+    font-size: 20px;
+    padding: 5px 15px;
+    transition: transform 0.15s ease, background-color 0.15s ease;
+    background-color: #c44d40;
+    color: white;
+    border-radius: 100px;
+}
 
 .gift {
     position: absolute;
@@ -45,4 +53,18 @@ body {
 
 #tree.placing .gift {
     pointer-events: none;
+}
+
+.trail-dot {
+    position: fixed;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #e6e1d5;
+    box-shadow: 0 0 8px rgba(229,198, 107, 0.8);
+    pointer-events: none;
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0.9;
+    transition: transform 0.45s ease-out, opacity 0.45s ease-out;
+    z-index: 9999;
 }
