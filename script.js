@@ -53,7 +53,7 @@ function showGift(gift) {
  
     giftCount = giftCount + 1;
     count.textContent = giftCount + "jolly";
-}
+};
 
 notebook.on("child_added", function (snapshot) {
     showGift(snapshot.val());
