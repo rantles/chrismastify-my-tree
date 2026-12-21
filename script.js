@@ -9,6 +9,8 @@ const firebaseConfig = {
     measurementId: "G-584P3BZRR3"
                     
 }
+
+firebase.initializeApp(firebaseConfig)
 const notebook = firebase.database().ref("gifts");
 
 const tree = document.getElementById("tree");
