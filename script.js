@@ -11,7 +11,7 @@ const firebaseConfig = {
 }
 
 firebase.initializeApp(firebaseConfig)
-const notebook = firebasee.database().ref("gifts");
+const notebook = firebase.database().ref("gifts");
 
 const tree = document.getElementById("tree");
 const count = document.getElementById("count");
