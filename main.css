@@ -4,7 +4,7 @@ body {
     background-size: cover;
     color: #364156;
     text-align: center;
-    font-family: cursive;
+    font-family: "comic sans MS", cursive;
     padding: 5px;
     font-size: 19px;
     line-height: 0.1;
@@ -20,6 +20,14 @@ p {
 * {
     box-sizing: border-box;
 }
+
+/* message box */
+#writeBox {
+    width: calc(100%-32pm);
+}
+
+
+
 
 #jolly-level {
     display: inline-block;
@@ -37,7 +45,7 @@ p {
 
 #treeImage {
     display: block;
-    width: px;
+    width: 350px;
     max-width: 80vw;
     height: auto;
 }
