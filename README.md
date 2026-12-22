@@ -6,3 +6,10 @@ Demo link: [Link](https://rantles.github.io/chrismastify-my-tree/)
 - A selection of ornaments to choose from + a message along with it
 - Mobile and PC friendly layout
 - All messages from ornaments can be seen and read by everyone
+
+## Images
+![Blank tree](assets/blank.png)
+
+![Mobile filled tree](assets/filled.png)
+
+![Add ornament](assets/add.png)
