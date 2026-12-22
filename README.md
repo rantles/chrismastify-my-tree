@@ -8,8 +8,11 @@ Demo link: [Link](https://rantles.github.io/chrismastify-my-tree/)
 - All messages from ornaments can be seen and read by everyone
 
 ## Images
-![Blank tree](assets/blank.png)
+<img src="assets/blank.png" alt="blank" width="400">
 
-![Mobile filled tree](assets/filled.png)
 
-![Add ornament](assets/add.png)
+<img src="assets/full.png" alt="full tree" width="300">
+
+
+<img src="assets/add.png" alt="add ornament" width="400">
+
